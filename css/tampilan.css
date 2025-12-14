@@ -1,0 +1,48 @@
+  main{
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    gap: 20px;
+}
+.judul{
+    width: 300px;
+    font-size: 2em;
+    font-weight: 900;
+}
+.sub-judul{
+    width: 300px;
+    font-weight: 300;
+    font-size: 16px;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    height: 350px;
+    background-color: rgb(4, 0, 255);
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
+footer ul{
+    text-transform: capitalize;
+    list-style: none;
+    padding: 10px 10px;
+}
+footer ul li{
+    margin-top: 2em;
+    color: white;
+}
